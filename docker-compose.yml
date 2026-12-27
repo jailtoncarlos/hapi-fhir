@@ -2,6 +2,7 @@ version: '3.7'
 
 services:
   fhir:
+    restart: "no"
     container_name: fhir
     image: "hapiproject/hapi:latest"
     ports:
@@ -13,8 +14,8 @@ services:
       - db
 
   db:
+    restart: "no"
     image: postgres
-    restart: always
     environment:
       POSTGRES_PASSWORD: admin
       POSTGRES_USER: admin
