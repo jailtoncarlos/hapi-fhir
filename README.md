@@ -8,3 +8,8 @@ Project HAPI FHIR JPA:
 - Need Help? Please see: https://github.com/hapifhir/hapi-fhir/wiki/Getting-Help
 
 Looking to get started? [These articles](https://saravanansubramanian.com/hl7tutorials/) are a great resource.
+
+Other Useful Links
+- https://groups.google.com/g/hapi-fhir
+- https://github.com/hapifhir/hapi-fhir/issues
+- https://groups.google.com/g/hapi-fhir
